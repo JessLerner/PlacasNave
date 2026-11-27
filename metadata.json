@@ -1,0 +1,6 @@
+{
+  "name": "NAVE.Plan — Generador Inteligente de Catálogos Comerciales",
+  "description": "Plataforma integral para la gestión multimarca, extracción documental con IA, cálculo comercial determinista, diseño de placas y exportación de catálogos PDF para NAVE.Plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
